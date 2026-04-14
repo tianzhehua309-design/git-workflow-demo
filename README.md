@@ -1,5 +1,5 @@
 # Git Workflow Demo
 
-This line is edited in main branch.
+This line is resolved after merge conflict.
 
 Managed with local Git and GitHub remote.

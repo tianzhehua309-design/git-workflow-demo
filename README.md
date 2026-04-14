@@ -1,5 +1,5 @@
 # Git Workflow Demo
 
-This is a demo project for learning Git workflow.
+This line is edited in feature branch.
 
 Managed with local Git and GitHub remote.
